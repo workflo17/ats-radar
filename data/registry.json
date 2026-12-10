@@ -6,7 +6,7 @@
    "ats": "greenhouse",
    "token": "figma",
    "detectedAt": "2026-09-04T01:14:23.958Z",
-   "lastVerified": "2026-12-08T11:30:02.664Z",
+   "lastVerified": "2026-12-10T11:30:02.665Z",
    "unresolvedSince": null
   },
   "stripe.com": {
@@ -14,7 +14,7 @@
    "ats": "greenhouse",
    "token": "stripe",
    "detectedAt": "2026-09-04T01:14:23.964Z",
-   "lastVerified": "2026-12-08T11:30:02.693Z",
+   "lastVerified": "2026-12-10T11:30:02.679Z",
    "unresolvedSince": null
   },
   "airtable.com": {
@@ -22,7 +22,7 @@
    "ats": "greenhouse",
    "token": "airtable",
    "detectedAt": "2026-09-04T01:14:24.180Z",
-   "lastVerified": "2026-12-08T11:30:03.219Z",
+   "lastVerified": "2026-12-10T11:30:02.905Z",
    "unresolvedSince": null
   },
   "ramp.com": {
@@ -30,7 +30,7 @@
    "ats": "ashby",
    "token": "ramp",
    "detectedAt": "2026-09-04T01:14:26.629Z",
-   "lastVerified": "2026-12-08T11:30:02.761Z",
+   "lastVerified": "2026-12-10T11:30:02.771Z",
    "unresolvedSince": null
   },
   "notion.so": {
@@ -38,14 +38,14 @@
    "ats": "ashby",
    "token": "notion",
    "detectedAt": "2026-09-04T01:14:27.102Z",
-   "lastVerified": "2026-12-08T11:30:02.901Z",
+   "lastVerified": "2026-12-10T11:30:02.915Z",
    "unresolvedSince": null
   },
   "retool.com": {
    "name": "Retool",
    "ats": null,
    "token": null,
-   "lastVerified": "2026-12-08T11:30:04.073Z",
+   "lastVerified": "2026-12-10T11:30:04.281Z",
    "unresolvedSince": "2026-09-04T01:14:27.298Z",
    "ambiguous": [
     "smartrecruiters:retool"
@@ -56,7 +56,7 @@
    "ats": "ashby",
    "token": "linear",
    "detectedAt": "2026-09-04T01:14:30.965Z",
-   "lastVerified": "2026-12-08T11:30:02.661Z",
+   "lastVerified": "2026-12-10T11:30:02.675Z",
    "unresolvedSince": null
   },
   "gopuff.com": {
@@ -64,7 +64,7 @@
    "ats": "lever",
    "token": "gopuff",
    "detectedAt": "2026-09-04T01:14:31.051Z",
-   "lastVerified": "2026-12-08T11:30:03.240Z",
+   "lastVerified": "2026-12-10T11:30:07.395Z",
    "unresolvedSince": null
   },
   "vanta.com": {
@@ -72,7 +72,7 @@
    "ats": "ashby",
    "token": "vanta",
    "detectedAt": "2026-09-04T01:14:51.161Z",
-   "lastVerified": "2026-12-08T11:30:03.053Z",
+   "lastVerified": "2026-12-10T11:30:03.025Z",
    "unresolvedSince": null
   },
   "deel.com": {
@@ -80,7 +80,7 @@
    "ats": "ashby",
    "token": "deel",
    "detectedAt": "2026-09-04T01:14:51.350Z",
-   "lastVerified": "2026-12-08T11:30:03.115Z",
+   "lastVerified": "2026-12-10T11:30:03.104Z",
    "unresolvedSince": null
   },
   "gusto.com": {
@@ -88,7 +88,7 @@
    "ats": "greenhouse",
    "token": "gusto",
    "detectedAt": "2026-09-04T01:14:51.374Z",
-   "lastVerified": "2026-12-08T11:30:03.395Z",
+   "lastVerified": "2026-12-10T11:30:03.287Z",
    "unresolvedSince": null
   },
   "checkr.com": {
@@ -96,14 +96,14 @@
    "ats": "greenhouse",
    "token": "checkr",
    "detectedAt": "2026-09-04T01:14:51.794Z",
-   "lastVerified": "2026-12-08T11:30:03.443Z",
+   "lastVerified": "2026-12-10T11:30:03.324Z",
    "unresolvedSince": null
   },
   "rippling.com": {
    "name": "Rippling",
    "ats": null,
    "token": null,
-   "lastVerified": "2026-12-08T11:30:04.099Z",
+   "lastVerified": "2026-12-10T11:30:04.622Z",
    "unresolvedSince": "2026-09-16T23:06:02.546Z",
    "detectedAt": "2026-09-04T16:49:54.608Z",
    "ambiguous": [
@@ -116,7 +116,7 @@
    "ats": "greenhouse",
    "token": "brex",
    "detectedAt": "2026-09-04T01:14:52.288Z",
-   "lastVerified": "2026-12-08T11:30:03.579Z",
+   "lastVerified": "2026-12-10T11:30:03.607Z",
    "unresolvedSince": null
   },
   "mercury.com": {
@@ -124,7 +124,7 @@
    "ats": "greenhouse",
    "token": "mercury",
    "detectedAt": "2026-09-04T01:14:52.524Z",
-   "lastVerified": "2026-12-08T11:30:03.650Z",
+   "lastVerified": "2026-12-10T11:30:03.791Z",
    "unresolvedSince": null
   },
   "plaid.com": {
@@ -132,7 +132,7 @@
    "ats": "ashby",
    "token": "plaid",
    "detectedAt": "2026-09-04T01:14:53.022Z",
-   "lastVerified": "2026-12-08T11:30:03.556Z",
+   "lastVerified": "2026-12-10T11:30:03.570Z",
    "unresolvedSince": null
   },
   "databricks.com": {
@@ -140,7 +140,7 @@
    "ats": "greenhouse",
    "token": "databricks",
    "detectedAt": "2026-09-04T01:14:53.732Z",
-   "lastVerified": "2026-12-08T11:30:03.898Z",
+   "lastVerified": "2026-12-10T11:30:04.119Z",
    "unresolvedSince": null
   },
   "vercel.com": {
@@ -148,7 +148,7 @@
    "ats": "greenhouse",
    "token": "vercel",
    "detectedAt": "2026-09-04T01:14:54.692Z",
-   "lastVerified": "2026-12-08T11:30:04.122Z",
+   "lastVerified": "2026-12-10T11:30:04.567Z",
    "unresolvedSince": null
   },
   "netlify.com": {
@@ -156,7 +156,7 @@
    "ats": "greenhouse",
    "token": "netlify",
    "detectedAt": "2026-09-04T01:14:54.990Z",
-   "lastVerified": "2026-12-08T11:30:04.366Z",
+   "lastVerified": "2026-12-10T11:30:04.640Z",
    "unresolvedSince": null
   },
   "gitlab.com": {
@@ -164,14 +164,14 @@
    "ats": "greenhouse",
    "token": "gitlab",
    "detectedAt": "2026-09-04T01:14:55.003Z",
-   "lastVerified": "2026-12-08T11:30:04.116Z",
+   "lastVerified": "2026-12-10T11:30:04.402Z",
    "unresolvedSince": null
   },
   "hashicorp.com": {
    "name": "HashiCorp",
    "ats": null,
    "token": null,
-   "lastVerified": "2026-12-08T11:30:04.945Z",
+   "lastVerified": "2026-12-10T11:30:04.920Z",
    "unresolvedSince": "2026-09-16T23:06:03.062Z",
    "detectedAt": "2026-09-04T16:49:57.590Z",
    "ambiguous": [
@@ -184,7 +184,7 @@
    "ats": "ashby",
    "token": "amplitude",
    "detectedAt": "2026-09-29T10:30:07.020Z",
-   "lastVerified": "2026-12-08T11:30:04.535Z",
+   "lastVerified": "2026-12-10T11:30:04.878Z",
    "unresolvedSince": null,
    "history": [
     {
@@ -199,7 +199,7 @@
    "ats": "greenhouse",
    "token": "mixpanel",
    "detectedAt": "2026-09-04T01:14:55.400Z",
-   "lastVerified": "2026-12-08T11:30:04.648Z",
+   "lastVerified": "2026-12-10T11:30:05.043Z",
    "unresolvedSince": null
   },
   "scale.com": {
@@ -207,7 +207,7 @@
    "ats": "greenhouse",
    "token": "scaleai",
    "detectedAt": "2026-09-16T22:57:58.320Z",
-   "lastVerified": "2026-12-08T11:30:03.815Z",
+   "lastVerified": "2026-12-10T11:30:03.907Z",
    "unresolvedSince": null,
    "history": []
   },
@@ -216,7 +216,7 @@
    "ats": "ashby",
    "token": "sentry",
    "detectedAt": "2026-09-04T01:14:55.646Z",
-   "lastVerified": "2026-12-08T11:30:04.388Z",
+   "lastVerified": "2026-12-10T11:30:04.822Z",
    "unresolvedSince": null
   },
   "webflow.com": {
@@ -224,7 +224,7 @@
    "ats": "greenhouse",
    "token": "webflow",
    "detectedAt": "2026-09-04T01:14:55.704Z",
-   "lastVerified": "2026-12-08T11:30:04.719Z",
+   "lastVerified": "2026-12-10T11:30:05.125Z",
    "unresolvedSince": null
   },
   "contentful.com": {
@@ -232,7 +232,7 @@
    "ats": "greenhouse",
    "token": "contentful",
    "detectedAt": "2026-09-04T01:14:55.874Z",
-   "lastVerified": "2026-12-08T11:30:04.909Z",
+   "lastVerified": "2026-12-10T11:30:05.200Z",
    "unresolvedSince": null
   },
   "posthog.com": {
@@ -240,7 +240,7 @@
    "ats": "ashby",
    "token": "posthog",
    "detectedAt": "2026-09-04T01:14:55.881Z",
-   "lastVerified": "2026-12-08T11:30:04.669Z",
+   "lastVerified": "2026-12-10T11:30:05.037Z",
    "unresolvedSince": null
   },
   "algolia.com": {
@@ -248,7 +248,7 @@
    "ats": "greenhouse",
    "token": "algolia",
    "detectedAt": "2026-09-04T01:14:55.993Z",
-   "lastVerified": "2026-12-08T11:30:05.003Z",
+   "lastVerified": "2026-12-10T11:30:05.300Z",
    "unresolvedSince": null
   },
   "twilio.com": {
@@ -256,7 +256,7 @@
    "ats": "greenhouse",
    "token": "twilio",
    "detectedAt": "2026-09-04T01:14:56.118Z",
-   "lastVerified": "2026-12-08T11:30:05.060Z",
+   "lastVerified": "2026-12-10T11:30:05.431Z",
    "unresolvedSince": null
   },
   "sanity.io": {
@@ -264,7 +264,7 @@
    "ats": "ashby",
    "token": "sanity",
    "detectedAt": "2026-09-04T01:14:56.125Z",
-   "lastVerified": "2026-12-08T11:30:06.407Z",
+   "lastVerified": "2026-12-10T11:30:05.243Z",
    "unresolvedSince": null
   },
   "intercom.com": {
@@ -272,7 +272,7 @@
    "ats": "greenhouse",
    "token": "intercom",
    "detectedAt": "2026-09-04T01:14:56.189Z",
-   "lastVerified": "2026-12-08T11:30:06.332Z",
+   "lastVerified": "2026-12-10T11:30:05.471Z",
    "unresolvedSince": null
   },
   "datadoghq.com": {
@@ -280,7 +280,7 @@
    "ats": "greenhouse",
    "token": "datadog",
    "detectedAt": "2026-09-04T01:14:56.201Z",
-   "lastVerified": "2026-12-08T11:30:04.404Z",
+   "lastVerified": "2026-12-10T11:30:04.869Z",
    "unresolvedSince": null
   },
   "calendly.com": {
@@ -288,7 +288,7 @@
    "ats": "greenhouse",
    "token": "calendly",
    "detectedAt": "2026-09-04T01:14:56.415Z",
-   "lastVerified": "2026-12-08T11:30:06.401Z",
+   "lastVerified": "2026-12-10T11:30:05.682Z",
    "unresolvedSince": null
   },
   "zapier.com": {
@@ -296,7 +296,7 @@
    "ats": "ashby",
    "token": "zapier",
    "detectedAt": "2026-09-04T01:14:56.547Z",
-   "lastVerified": "2026-12-08T11:30:06.428Z",
+   "lastVerified": "2026-12-10T11:30:05.587Z",
    "unresolvedSince": null
   },
   "miro.com": {
@@ -304,14 +304,14 @@
    "ats": "ashby",
    "token": "miro",
    "detectedAt": "2026-09-04T01:14:56.649Z",
-   "lastVerified": "2026-12-08T11:30:07.727Z",
+   "lastVerified": "2026-12-10T11:30:05.703Z",
    "unresolvedSince": null
   },
   "front.com": {
    "name": "Front",
    "ats": "ashby",
    "token": "frontcareers",
-   "lastVerified": "2026-12-08T11:30:06.327Z",
+   "lastVerified": "2026-12-10T11:30:05.441Z",
    "unresolvedSince": null,
    "ambiguous": [
     "workable:front",
@@ -325,7 +325,7 @@
    "ats": "ashby",
    "token": "loom",
    "detectedAt": "2026-09-04T01:14:56.982Z",
-   "lastVerified": "2026-12-08T11:30:07.116Z",
+   "lastVerified": "2026-12-10T11:30:05.692Z",
    "unresolvedSince": null
   },
   "duolingo.com": {
@@ -333,7 +333,7 @@
    "ats": "greenhouse",
    "token": "duolingo",
    "detectedAt": "2026-09-04T01:14:56.993Z",
-   "lastVerified": "2026-12-08T11:30:07.719Z",
+   "lastVerified": "2026-12-10T11:30:05.905Z",
    "unresolvedSince": null
   },
   "discord.com": {
@@ -341,7 +341,7 @@
    "ats": "greenhouse",
    "token": "discord",
    "detectedAt": "2026-09-04T01:14:56.995Z",
-   "lastVerified": "2026-12-08T11:30:07.980Z",
+   "lastVerified": "2026-12-10T11:30:05.999Z",
    "unresolvedSince": null
   },
   "reddit.com": {
@@ -349,14 +349,14 @@
    "ats": "greenhouse",
    "token": "reddit",
    "detectedAt": "2026-09-04T01:14:57.311Z",
-   "lastVerified": "2026-12-08T11:30:08.099Z",
+   "lastVerified": "2026-12-10T11:30:06.181Z",
    "unresolvedSince": null
   },
   "grammarly.com": {
    "name": "Grammarly",
    "ats": null,
    "token": null,
-   "lastVerified": "2026-12-08T11:30:08.862Z",
+   "lastVerified": "2026-12-10T11:30:06.930Z",
    "unresolvedSince": "2026-09-16T23:06:05.532Z",
    "detectedAt": "2026-09-04T16:49:59.583Z",
    "ambiguous": [
@@ -369,7 +369,7 @@
    "ats": "ashby",
    "token": "quora",
    "detectedAt": "2026-09-04T01:14:57.688Z",
-   "lastVerified": "2026-12-08T11:30:08.009Z",
+   "lastVerified": "2026-12-10T11:30:06.236Z",
    "unresolvedSince": null
   },
   "instacart.com": {
@@ -377,7 +377,7 @@
    "ats": "greenhouse",
    "token": "instacart",
    "detectedAt": "2026-09-04T01:14:57.696Z",
-   "lastVerified": "2026-12-08T11:30:08.330Z",
+   "lastVerified": "2026-12-10T11:30:06.489Z",
    "unresolvedSince": null
   },
   "robinhood.com": {
@@ -385,7 +385,7 @@
    "ats": "greenhouse",
    "token": "robinhood",
    "detectedAt": "2026-09-04T01:14:57.951Z",
-   "lastVerified": "2026-12-08T11:30:08.650Z",
+   "lastVerified": "2026-12-10T11:30:06.768Z",
    "unresolvedSince": null
   },
   "coinbase.com": {
@@ -393,14 +393,14 @@
    "ats": "greenhouse",
    "token": "coinbase",
    "detectedAt": "2026-09-04T01:14:58.028Z",
-   "lastVerified": "2026-12-08T11:30:08.654Z",
+   "lastVerified": "2026-12-10T11:30:06.976Z",
    "unresolvedSince": null
   },
   "eventbrite.com": {
    "name": "Eventbrite",
    "ats": null,
    "token": null,
-   "lastVerified": "2026-12-08T11:30:11.642Z",
+   "lastVerified": "2026-12-10T11:30:07.399Z",
    "unresolvedSince": "2026-09-16T23:06:06.605Z",
    "detectedAt": "2026-09-04T16:50:00.148Z",
    "ambiguous": [
@@ -413,7 +413,7 @@
    "ats": "greenhouse",
    "token": "chime",
    "detectedAt": "2026-09-04T01:14:58.204Z",
-   "lastVerified": "2026-12-08T11:30:08.964Z",
+   "lastVerified": "2026-12-10T11:30:07.244Z",
    "unresolvedSince": null
   },
   "affirm.com": {
@@ -421,14 +421,14 @@
    "ats": "greenhouse",
    "token": "affirm",
    "detectedAt": "2026-09-04T01:14:58.319Z",
-   "lastVerified": "2026-12-08T11:30:09.043Z",
+   "lastVerified": "2026-12-10T11:30:07.264Z",
    "unresolvedSince": null
   },
   "doordash.com": {
    "name": "DoorDash",
    "ats": null,
    "token": null,
-   "lastVerified": "2026-12-08T11:30:09.991Z",
+   "lastVerified": "2026-12-10T11:30:07.378Z",
    "unresolvedSince": "2026-09-16T23:06:06.636Z",
    "detectedAt": "2026-09-04T16:50:00.297Z",
    "ambiguous": [
@@ -441,7 +441,7 @@
    "ats": "greenhouse",
    "token": "faire",
    "detectedAt": "2026-09-04T01:14:58.633Z",
-   "lastVerified": "2026-12-08T11:30:09.458Z",
+   "lastVerified": "2026-12-10T11:30:07.603Z",
    "unresolvedSince": null
   },
   "benchling.com": {
@@ -449,7 +449,7 @@
    "ats": "ashby",
    "token": "benchling",
    "detectedAt": "2026-09-04T01:14:58.688Z",
-   "lastVerified": "2026-12-08T11:30:09.418Z",
+   "lastVerified": "2026-12-10T11:30:07.559Z",
    "unresolvedSince": null
   },
   "carta.com": {
@@ -457,14 +457,14 @@
    "ats": "greenhouse",
    "token": "carta",
    "detectedAt": "2026-09-04T01:14:58.860Z",
-   "lastVerified": "2026-12-08T11:30:09.858Z",
+   "lastVerified": "2026-12-10T11:30:07.664Z",
    "unresolvedSince": null
   },
   "marqeta.com": {
    "name": "Marqeta",
    "ats": null,
    "token": null,
-   "lastVerified": "2026-12-08T11:30:26.343Z",
+   "lastVerified": "2026-12-10T11:30:08.172Z",
    "unresolvedSince": "2026-09-04T01:14:58.903Z",
    "ambiguous": [
     "smartrecruiters:marqeta"
@@ -474,7 +474,7 @@
    "name": "Whatnot",
    "ats": null,
    "token": null,
-   "lastVerified": "2026-12-08T11:30:10.849Z",
+   "lastVerified": "2026-12-10T11:30:08.422Z",
    "unresolvedSince": "2026-09-16T23:06:07.993Z",
    "detectedAt": "2026-09-04T16:50:01.291Z",
    "ambiguous": [
@@ -487,7 +487,7 @@
    "ats": "smartrecruiters",
    "token": "gong",
    "detectedAt": "2026-09-16T22:58:07.833Z",
-   "lastVerified": "2026-12-08T11:30:10.431Z",
+   "lastVerified": "2026-12-10T11:30:07.929Z",
    "unresolvedSince": null,
    "history": []
   },
@@ -496,7 +496,7 @@
    "ats": "ashby",
    "token": "attio",
    "detectedAt": "2026-09-04T01:14:59.694Z",
-   "lastVerified": "2026-12-08T11:30:10.741Z",
+   "lastVerified": "2026-12-10T11:30:08.138Z",
    "unresolvedSince": null
   },
   "canva.com": {
@@ -504,7 +504,7 @@
    "ats": "smartrecruiters",
    "token": "canva",
    "detectedAt": "2026-09-16T22:58:02.803Z",
-   "lastVerified": "2026-12-08T11:30:07.729Z",
+   "lastVerified": "2026-12-10T11:30:06.087Z",
    "unresolvedSince": null,
    "history": [],
    "ambiguous": [
@@ -516,7 +516,7 @@
    "name": "Clay",
    "ats": "recruitee",
    "token": "clay",
-   "lastVerified": "2026-12-08T11:30:11.191Z",
+   "lastVerified": "2026-12-10T11:30:08.288Z",
    "unresolvedSince": null,
    "ambiguous": [
     "smartrecruiters:clay"
@@ -534,7 +534,7 @@
    "name": "Lever",
    "ats": null,
    "token": null,
-   "lastVerified": "2026-12-08T11:30:11.950Z",
+   "lastVerified": "2026-12-10T11:30:09.694Z",
    "unresolvedSince": "2026-09-16T23:06:10.506Z",
    "ambiguous": [
     "lever:lever",
@@ -547,7 +547,7 @@
    "name": "Workable",
    "ats": null,
    "token": null,
-   "lastVerified": "2026-12-08T11:30:28.390Z",
+   "lastVerified": "2026-12-10T11:30:09.780Z",
    "unresolvedSince": "2026-09-04T01:15:01.165Z",
    "ambiguous": [
     "smartrecruiters:workable"
@@ -558,7 +558,7 @@
    "ats": "smartrecruiters",
    "token": "smartrecruiters",
    "detectedAt": "2026-09-16T22:58:09.641Z",
-   "lastVerified": "2026-12-08T11:30:11.419Z",
+   "lastVerified": "2026-12-10T11:30:08.652Z",
    "unresolvedSince": null,
    "history": [],
    "ambiguous": [
@@ -571,7 +571,7 @@
    "ats": "greenhouse",
    "token": "greenhouse",
    "detectedAt": "2026-09-04T01:15:01.182Z",
-   "lastVerified": "2026-12-08T11:30:11.620Z",
+   "lastVerified": "2026-12-10T11:30:08.605Z",
    "unresolvedSince": null
   },
   "ashbyhq.com": {
@@ -579,7 +579,7 @@
    "ats": "ashby",
    "token": "ashby",
    "detectedAt": "2026-09-04T01:15:01.668Z",
-   "lastVerified": "2026-12-08T11:30:11.050Z",
+   "lastVerified": "2026-12-10T11:30:08.376Z",
    "unresolvedSince": null
   },
   "outreach.io": {
@@ -587,7 +587,7 @@
    "ats": "lever",
    "token": "outreach",
    "detectedAt": "2026-09-04T01:15:05.577Z",
-   "lastVerified": "2026-12-08T11:30:10.493Z",
+   "lastVerified": "2026-12-10T11:30:08.082Z",
    "unresolvedSince": null
   }
  }
